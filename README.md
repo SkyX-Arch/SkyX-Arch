@@ -3,212 +3,143 @@
 
 # SkyX-Arch
 
-### Independent Developer · Digital Product Creator · Psychology Graduate
+**Independent Developer & Digital Product Creator**
 
-<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=18&duration=3500&pause=1200&color=58A6FF&center=true&vCenter=true&width=750&lines=Independent+Product+Development;Creator+of+Iney;Technology+meets+Psychology;Human-Centered+Digital+Experiences;Engineering+with+Purpose" />
+Technology · Psychology · Design
 
-<br>
-
-<img src="https://img.shields.io/badge/Development-Independent-58A6FF?style=for-the-badge">
-<img src="https://img.shields.io/badge/Project-Iney-91B8DB?style=for-the-badge">
-<img src="https://img.shields.io/badge/Background-Psychology-8B9DC3?style=for-the-badge">
-<img src="https://img.shields.io/badge/Experience-Android%20Engineering-3DDC84?style=for-the-badge&logo=android&logoColor=white">
+*Engineering with purpose. Technology with empathy.*
 
 </div>
 
 ---
 
-## 👋 About Me
+## About
 
-Independent developer and psychology graduate working at the intersection of technology, psychology, and human-centered product design.
+I am an independent developer and psychology graduate working at the intersection of technology, psychology, and design.
 
-My technical background includes Android platform development, MediaTek device adaptation, system security, and custom operating system maintenance.
+My background combines Android platform engineering, legal psychology, and professional retraining in clinical psychology.
 
-Having previously maintained custom Android distributions for Xiaomi 12T (plato), I am now shifting my focus toward independent digital products, psychological literacy, and community-oriented technology.
+Previously, my work focused on Android platform adaptation, MediaTek device integration, and custom operating system maintenance. Today, I focus on building independent digital products that bring together technical reliability, thoughtful design, and an understanding of human needs.
 
-My goal is to create reliable, accessible, and meaningful digital experiences that respect individual needs, privacy, and autonomy.
-
----
-
-## 🌐 Project Ecosystem
-
-| Project | Direction | Status |
-| --- | --- | --- |
-| **Iney (Иней)** | Human-centered digital product | 🟢 In development |
-| **В своей шкуре** | Psychology and community initiative | 🟢 Active |
-| **crDroid for plato** | Android platform development | ⏸️ Development halted |
-| **AxionOS for plato** | Custom Android distribution | 🔴 Discontinued |
+I believe technology should respect individuality, protect privacy, and support personal autonomy.
 
 ---
 
-## ❄️ Iney — Иней
+## Current Projects
 
-> Technology for understanding yourself.
+### Иней / Iney
 
-**Iney** is an independent digital product developed as part of **В своей шкуре** (In Your Own Skin), a psychology and community initiative.
+`Digital Product` · `In Development`
 
-The project brings together technology, psychological knowledge, and thoughtful product design to create accessible tools for self-reflection and emotional awareness.
+Iney is an independent digital product developed within **В своей шкуре**, bringing technology and psychological knowledge together.
 
-### Product Direction
+The project explores how digital tools can support self-understanding, emotional awareness, and psychological literacy through accessible and thoughtfully designed experiences.
 
-- Psychological literacy
-- Emotional awareness and self-reflection
-- Accessible digital tools
-- Human-centered interface design
-- Privacy-conscious development
-- Respect for individual experiences
+**Core direction**
+
+- Human-centered digital experiences
+- Psychological literacy and self-reflection
+- Accessible and non-judgmental design
+- Privacy and personal autonomy
 - Community-oriented functionality
+- Ethical and responsible development
 
-### Philosophy
+Iney is intended to complement, not replace, professional psychological care.
 
-Technology should support people without replacing their autonomy or professional psychological care.
+**My role:** Founder, product creator and developer.
 
-Iney is being developed with an emphasis on ethical responsibility, accessibility, privacy, and a non-judgmental user experience.
+### В своей шкуре / In Your Own Skin
 
-**Role:** Founder, product creator and developer.
+`Independent Initiative` · `Active`
 
-**Status:** In development.
+An independent psychology and community initiative focused on self-understanding, acceptance, psychological literacy, and emotional well-being.
 
----
+The project brings together educational content, community development, visual communication, and digital product creation.
 
-## 🦊 В своей шкуре
+Iney represents the technological direction of this evolving ecosystem.
 
-*In Your Own Skin*
-
-An independent psychology and community initiative focused on self-understanding, emotional well-being, acceptance, and psychological literacy.
-
-The project combines educational content, community development, visual identity, and digital product creation.
-
-Iney represents the technological direction of this initiative.
-
-### Core Values
-
-- Empathy and acceptance
-- Respect for individuality
-- Psychological literacy
-- Non-discrimination
-- Personal autonomy
-- Ethical responsibility
+**My role:** Founder and project lead.
 
 ---
 
-## 📱 Android Development — Legacy
+## Engineering Legacy
 
-Previously an independent maintainer of **crDroid** and **AxionOS** for **Xiaomi 12T (plato)**.
+Before shifting my focus toward independent digital products, I maintained custom Android distributions for **Xiaomi 12T (plato)**.
 
-My Android development work focused on platform adaptation, MediaTek hardware integration, vendor compatibility, SELinux policies, and system stability.
+My work involved adapting modern Android versions to MediaTek hardware, maintaining device configurations, integrating proprietary vendor components, and improving system reliability.
 
-Active Android ROM development has been halted as my focus shifts toward independent digital products.
+Active Android ROM development has been halted.
 
-AxionOS for plato has been discontinued and is no longer supported.
+### Android Projects
 
-### Previously Maintained Device
+| Project | Device | Status |
+| :--- | :--- | :--- |
+| [crDroid](https://github.com/SkyX-Arch/crdroid-ota) | Xiaomi 12T | Development halted |
+| [AxionOS](https://github.com/SkyX-Arch/axionos-ota) | Xiaomi 12T | Discontinued |
 
-| Device | Platform | Android | Build Type |
-| --- | --- | --- | --- |
-| **Xiaomi 12T (plato)** | MediaTek MT6895 | Android 17 | `user` |
+AxionOS is no longer maintained or supported.
 
-### Device Trees
+### Device Repositories
 
 | Repository | Description |
-| --- | --- |
-| [`android_device_xiaomi_plato`](https://github.com/SkyX-Arch/android_device_xiaomi_plato) | Device configuration and platform integration |
-| [`android_vendor_xiaomi_plato`](https://github.com/SkyX-Arch/android_vendor_xiaomi_plato) | Proprietary vendor components |
+| :--- | :--- |
+| [android_device_xiaomi_plato](https://github.com/SkyX-Arch/android_device_xiaomi_plato) | Device configuration and platform adaptation |
+| [android_vendor_xiaomi_plato](https://github.com/SkyX-Arch/android_vendor_xiaomi_plato) | Proprietary vendor components |
 
-### ROM Projects
-
-| Repository | Description | Status |
-| --- | --- | --- |
-| [`crdroid-ota`](https://github.com/SkyX-Arch/crdroid-ota) | crDroid releases and OTA infrastructure | ⏸️ Development halted |
-| [`axionos-ota`](https://github.com/SkyX-Arch/axionos-ota) | AxionOS releases and OTA infrastructure | 🔴 Discontinued |
-
-### Technical Achievements
+### Technical Experience
 
 - Android 17 platform bring-up
+- MediaTek MT6895 platform adaptation
 - Release-signed `user` builds
 - OTA update infrastructure
-- Major SELinux policy rework
-- Connectivity and telephony fixes
+- SELinux policy development
+- Connectivity and telephony integration
 - Dolby Atmos integration
-- MediaTek AI display enhancements
-- Vendor integration and platform adaptation
-- System stability and performance optimization
+- MediaTek display enhancements
+- Vendor compatibility and hardware integration
+- System debugging and performance optimization
+
+These projects remain part of my engineering portfolio and technical background.
 
 ---
 
-## 🛠️ Areas of Expertise & Interest
+## Areas of Focus
 
-### Digital Product Development
+### Technology
 
-- Independent product development
-- Telegram bots and Mini Apps
-- Human-centered design
-- User experience and accessibility
-- Visual identity systems
-- Workflow automation
-- Privacy-conscious architecture
+System engineering, independent software development, digital products, automation, security, and privacy.
 
-### Psychology & Technology
+### Psychology
 
-- Psychological literacy
-- Emotional awareness
-- Self-reflection tools
-- Digital well-being
-- Community development
-- Ethical technology development
+Psychological literacy, self-understanding, emotional awareness, individual differences, and ethical responsibility.
 
-### System Engineering
+### Design
 
-- Android platform development
-- MediaTek hardware adaptation
-- Device tree development
-- Vendor integration
-- System security and SELinux
-- Hardware feature enablement
-- System debugging and optimization
+Human-centered product design, visual identity, accessibility, user experience, and meaningful digital communication.
 
 ---
 
-## 🚧 Current Focus
+## Principles
 
-- Development of Iney
-- Digital ecosystem for В своей шкуре
-- Product design and user experience
-- Visual identity and brand development
-- Community-oriented digital tools
-- Integration of technology and psychology
-
----
-
-## 🧭 Development Principles
-
-| Principle | Approach |
-| --- | --- |
-| **Reliability** | Build systems people can depend on |
-| **Security** | Treat security as a fundamental requirement |
-| **Privacy** | Respect personal data and boundaries |
-| **Accessibility** | Make technology approachable |
-| **Autonomy** | Give people meaningful control |
-| **Empathy** | Consider individual needs and experiences |
-| **Responsibility** | Understand the human impact of technical decisions |
-
----
-
-## 📊 GitHub Activity
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=SkyX-Arch&theme=tokyo-night&hide_border=true">
-</p>
+| | |
+| :--- | :--- |
+| **Reliability** | Build systems people can depend on. |
+| **Privacy** | Respect personal data and boundaries. |
+| **Accessibility** | Make technology approachable and understandable. |
+| **Autonomy** | Give people meaningful control over their experiences. |
+| **Empathy** | Recognize individual needs and differences. |
+| **Responsibility** | Consider the human impact of technical decisions. |
+| **Intentionality** | Build with a clear purpose, not simply because something is possible. |
 
 ---
 
 <div align="center">
 
-### Engineering with Purpose. Technology with Empathy.
+### Engineering with purpose.
+### Technology with empathy.
 
-*From building operating systems to building meaningful digital experiences.*
+*From building operating systems to creating meaningful digital experiences.*
 
 **SkyX-Arch**
 
 </div>
-
